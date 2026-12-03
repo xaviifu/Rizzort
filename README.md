@@ -1,6 +1,6 @@
 # Group 1 Rizzort: A Pool Resort Management System (C# Windows Forms)
 
-One-sentence purpose: lets resort staff sign in, book a package and cottage for a guest, print the receipt, and manage saved reservations.
+Purpose: Lets resort staff sign in, book a package and cottage for a guest, print the receipt, and manage saved reservations.
 
 ## How to run
 1. Install **SQL Server Express** (with SQL Server Management Studio, SSMS, to view the data) and make sure the SQL Server (SQLEXPRESS) service is running.
