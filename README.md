@@ -1,4 +1,4 @@
-# Rizzort Pool Resort – Booking and Reservation System (C# Windows Forms)
+# Group 1 Rizzort Pool Resort – Booking and Reservation System (C# Windows Forms)
 
 One-sentence purpose: lets resort staff sign in, book a package and cottage for a guest, print the receipt, and manage saved reservations.
 
